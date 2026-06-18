@@ -1,1 +1,0 @@
-# podarki_v_kz
